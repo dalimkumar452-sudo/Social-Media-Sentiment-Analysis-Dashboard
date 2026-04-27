@@ -1,0 +1,53 @@
+# --- Python Environment ---
+# Virtual environments
+venv/
+env/
+.env/
+bin/
+lib/
+include/
+
+# --- Python Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# --- Data & Models (Crucial for GitHub) ---
+# Do not push large datasets
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Do not push trained model files (they are usually large)
+models/*.pkl
+models/*.h5
+models/*.joblib
+models/*.sav
+
+# --- Dashboard & Streamlit ---
+# Streamlit credentials and config
+.streamlit/config.toml
+.streamlit/credentials.toml
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDEs and Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs & Outputs ---
+logs/
+*.log
+outputs/plots/*.png
+outputs/plots/*.pdf
+
+# --- Environment Variables ---
+# Never push your API keys (Twitter/YouTube API keys)
+.env
+keys.json
